@@ -8,3 +8,8 @@ Your job is to find all of the invalid IDs that appear in the given ranges
 
 What do you get if you add up all of the invalid IDs?
 
+## Task 2
+Now, an ID is invalid if it is made only of some sequence of digits repeated at least twice.
+
+What do you get if you add up all of the invalid IDs using these new rules?
+
