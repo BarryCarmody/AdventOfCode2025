@@ -10,3 +10,10 @@ The total output joltage is the sum of the maximum joltage from each bank
 
 What is the total output joltage?
 
+## Task 2
+Now, you need to make the largest joltage by turning on exactly twelve batteries within each bank.
+
+The joltage output for the bank is still the number formed by the digits of the batteries you've turned on; the only difference is that now there will be 12 digits in each bank's joltage output instead of two.
+
+
+

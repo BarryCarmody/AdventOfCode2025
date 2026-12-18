@@ -13,5 +13,17 @@ for b in banks:
     voltage += int(combo)
 
 print("Task 1: ", voltage)
-    
 
+voltage = 0
+
+for b in banks:
+    d12 = [int(b[0:i]) for i in range(1, 13)]
+    d12.insert(0, 0)
+
+    for i in range(len(b)):
+        for j in range(min(12, i), 0, -1):
+            d12[j] = max(d12[j - 1] * 10 + int(b[i]), d12[j])
+
+    voltage += d12[-1]
+
+print("Task 2: ", voltage)
